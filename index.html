@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f0e8">
+  <meta name="description" content="Условная аналитика продаж NovaSkill за июнь — август 2026 года.">
+  <title>NovaSkill — Аналитика продаж</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23173b34'/%3E%3Cpath d='M7 24V8h3l12 12V8h3v16h-3L10 12v12Z' fill='%23ffbf9b'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="NovaSkill — на главную">NovaSkill<span class="brand__mark" aria-hidden="true">.</span></a>
+    <span class="header-label">Аналитика продаж</span>
+    <a class="header-link" href="#staffing">К расчёту <span aria-hidden="true">↘</span></a>
+  </header>
+
+  <main class="page-shell" id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="eyebrow">Июнь — август 2026 <span class="eyebrow__dot" aria-hidden="true"></span> Условные данные</p>
+        <h1 id="hero-title">Начать с вечерней смены</h1>
+        <p class="hero__lead">С 18:30 до 22:30 приходит <strong>64% контактов</strong>. Медиана первого касания у подрядчика — <strong>8 ч 40 мин</strong>. Передайте своей команде часть вечерних обращений, чтобы проверить, сократится ли ожидание.</p>
+        <button class="button button--primary" id="show-recommendation" type="button">Показать рекомендацию <span aria-hidden="true">↗</span></button>
+      </div>
+      <aside class="hero__visual" aria-label="Распределение контактов по времени суток">
+        <div class="hero__visual-top"><span>ВХОДЯЩИЕ КОНТАКТЫ</span><span>18:30 — 22:30</span></div>
+        <p class="hero__visual-title">За четыре вечерних часа</p>
+        <div class="hero__metric"><strong>64<span class="percent-sign">%</span></strong><span>суточного<br>потока</span></div>
+        <div class="hero__track" role="img" aria-label="36 процентов обращений вне вечернего окна, 64 процента с 18:30 до 22:30">
+          <span class="hero__segment hero__segment--rest"></span><span class="hero__segment hero__segment--evening"></span>
+        </div>
+        <div class="hero__track-labels"><span>Вне окна · 36%</span><span>18:30—22:30 · 64%</span></div>
+
+      </aside>
+    </section>
+
+    <section class="section" id="dynamics" aria-labelledby="dynamics-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">ДИНАМИКА ПОТОКА</p><h2 id="dynamics-title">Горячих заявок<br>стало вдвое больше</h2></div>
+        <div class="month-controls" role="group" aria-label="Выбрать месяц">
+          <button type="button" data-month="0" aria-pressed="false">Июн</button>
+          <button type="button" data-month="1" aria-pressed="false">Июл</button>
+          <button type="button" data-month="2" aria-pressed="true" class="is-active">Авг</button>
+        </div>
+      </div>
+      <div class="dynamics-layout">
+        <div class="chart" aria-label="Сравнение тёплых и горячих лидов по месяцам">
+          <div class="chart__legend"><span><i class="legend-dot legend-dot--warm"></i>Тёплые контакты</span><span><i class="legend-dot legend-dot--hot"></i>Горячие заявки</span><span class="chart__unit">в среднем за день</span></div>
+          <div class="chart__row"><span class="chart__label">Июнь</span><div class="chart__bars"><div class="chart__bar-line"><span class="chart__bar chart__bar--warm" style="--bar:52.3%"></span><b class="chart__value">92</b></div><div class="chart__bar-line"><span class="chart__bar chart__bar--hot" style="--bar:5.1%"></span><b class="chart__value">9</b></div></div></div>
+          <div class="chart__row"><span class="chart__label">Июль</span><div class="chart__bars"><div class="chart__bar-line"><span class="chart__bar chart__bar--warm" style="--bar:72.2%"></span><b class="chart__value">127</b></div><div class="chart__bar-line"><span class="chart__bar chart__bar--hot" style="--bar:8%"></span><b class="chart__value">14</b></div></div></div>
+          <div class="chart__row"><span class="chart__label">Август</span><div class="chart__bars"><div class="chart__bar-line"><span class="chart__bar chart__bar--warm" style="--bar:100%"></span><b class="chart__value">176</b></div><div class="chart__bar-line"><span class="chart__bar chart__bar--hot" style="--bar:10.2%"></span><b class="chart__value">18</b></div></div></div>
+        </div>
+        <aside class="selected-month" aria-live="polite"><span class="selected-month__label" id="month-caption">Август · в среднем за день</span><div class="selected-month__figures"><p><strong id="warm-kpi">176</strong><span>тёплые контакты</span></p><p><strong id="hot-kpi">18</strong><span>горячие заявки</span></p></div></aside>
+      </div>
+      <div class="metric-strip" aria-label="Поток в дни живого запуска">
+        <div class="metric"><strong>420</strong><span>новых контактов за день<br>живого запуска в среднем</span></div><div class="metric"><strong>690</strong><span>новых контактов<br>в пиковый день</span></div><div class="metric"><strong>до 86</strong><span>горячих заявок<br>в пиковый день</span></div><div class="metric"><strong>2 дня</strong><span>с пиковым<br>потоком</span></div>
+      </div>
+    </section>
+
+    <section class="section section--tinted" aria-labelledby="funnel-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">ВОРОНКА ПРОДАЖ</p><h2 id="funnel-title">Кто доходит<br>до полной оплаты</h2></div>
+        <div class="funnel-controls" role="group" aria-label="Выбрать тип обращений"><button type="button" data-funnel="warm" aria-pressed="true" class="is-active">Тёплые</button><button type="button" data-funnel="hot" aria-pressed="false">Горячие</button></div>
+      </div>
+      <p class="section-intro">Из 100 горячих заявок до полной оплаты доходят 43. Среди тёплых контактов — 7 из 100.</p>
+      <div class="funnel-list" aria-label="Воронка обращений из ста">
+        <div class="funnel-row"><div class="funnel-row__heading"><span>Начали диалог</span><strong><span data-stage-value="0">64</span><small> / 100</small></strong></div><div class="funnel-row__track"><span class="funnel-row__bar" data-stage-bar="0" style="--bar:64%"></span></div></div>
+        <div class="funnel-row"><div class="funnel-row__heading"><span>Оформили заказ или внесли деньги</span><strong><span data-stage-value="1">18</span><small> / 100</small></strong></div><div class="funnel-row__track"><span class="funnel-row__bar" data-stage-bar="1" style="--bar:18%"></span></div></div>
+        <div class="funnel-row"><div class="funnel-row__heading"><span>Полностью оплатили за 14 дней</span><strong><span data-stage-value="2">7</span><small> / 100</small></strong></div><div class="funnel-row__track"><span class="funnel-row__bar" data-stage-bar="2" style="--bar:7%"></span></div></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="operations-title">
+      <div class="section-heading"><div><p class="eyebrow">АУТСОРСИНГ</p><h2 id="operations-title">За 15 минут ответ<br>получают 6%</h2></div><p class="section-side-note">Показатели подрядчика</p></div>
+      <div class="operations-grid">
+        <article class="operation-card operation-card--lead"><span class="operation-card__index">КОМАНДА</span><div class="operation-card__pair"><p><strong>12</strong><span>в штате</span></p><i aria-hidden="true">/</i><p><strong>9,2</strong><span>в смене</span></p></div><p class="operation-card__foot">9,2 — среднее за день</p></article>
+        <article class="operation-card"><span class="operation-card__index">ЗА ДЕНЬ НА ЧЕЛОВЕКА</span><strong class="operation-card__number">96</strong><p>попыток звонка</p><strong class="operation-card__number operation-card__number--small">118</strong><p>сообщений за день</p></article>
+        <article class="operation-card"><span class="operation-card__index">ВРЕМЯ НА ЧЕЛОВЕКА</span><strong class="operation-card__number">128 <small>мин</small></strong><p>на телефоне за день, включая гудки</p><strong class="operation-card__number operation-card__number--small">6,2 <small>ч</small></strong><p>зафиксированной активности за день</p></article>
+        <article class="operation-card"><span class="operation-card__index">СКОРОСТЬ ОТВЕТА</span><strong class="operation-card__number">6%</strong><p>получают ответ за 15 минут</p><strong class="operation-card__number operation-card__number--small">34%</strong><p>получают ответ за 3 рабочих часа</p></article>
+      </div>
+      <p class="automation-note"><span class="automation-note__mark" aria-hidden="true">↗</span><span>На <strong>65%</strong> входящих сообщений первым отвечает только автоматический сервис. Поэтому в пилоте отдельно измеряйте время до ответа человека.</span></p>
+    </section>
+
+    <section class="section staffing" id="staffing" aria-labelledby="staffing-title">
+      <div class="section-heading"><div><p class="eyebrow">РАСЧЁТ ШТАТА</p><h2 id="staffing-title">Сколько людей<br>нужно на линии?</h2></div><p class="section-side-note">Обычный день · отдел работает 7/7</p></div>
+      <div class="staffing__panel">
+        <div class="staffing__controls"><label for="managers">Менеджеров в смене</label><div class="staffing__range"><input id="managers" type="range" min="4" max="12" value="7" step="1" aria-describedby="staffing-note"><div class="staffing__range-scale"><span>4</span><span>12</span></div></div></div>
+        <output class="staffing__readout" for="managers"><span id="manager-count">7</span><small>в смене</small></output>
+        <div class="staffing__summary"><div><span class="staffing__label">Нагрузка, ч на человека</span><strong id="load">6,9</strong></div><div><span class="staffing__label">Ёмкость смены, ч в день</span><strong id="capacity">49</strong></div><p class="staffing__status" id="status" role="status">Баланс</p></div>
+        <p class="staffing__note" id="staffing-note">48 часов работы в день ÷ 7 полезных часов за смену = 6,86. Округляем до 7 менеджеров в обычный день. Это 49 выходов в неделю.</p>
+      </div>
+      <div class="metric-strip roster" aria-label="Списочный состав отдела">
+        <div class="metric"><strong>9</strong><span>по графику 6/1<br>49 выходов ÷ 6 смен</span></div>
+        <div class="metric"><strong>10</strong><span>базовый штат при 5/2<br>49 выходов ÷ 5 смен</span></div>
+        <div class="metric"><strong>12</strong><span>при 5/2 с резервом<br>на два отсутствия одновременно</span></div>
+      </div><p class="staffing__disclaimer">Резерв покрывает отпуска и болезни. Трудоёмкость пикового дня неизвестна, поэтому на два дня запуска сохраните поддержку подрядчика.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand brand--footer" href="#top">NovaSkill<span class="brand__mark" aria-hidden="true">.</span></a><span>Аналитика продаж · Июнь — август 2026</span><span class="site-footer__note">Все данные условные</span></footer>
+
+  <dialog class="dialog" id="recommendation" aria-labelledby="recommendation-title" aria-describedby="recommendation-description">
+    <div class="dialog__panel"><form method="dialog"><button class="dialog__close" id="close-recommendation" type="submit" aria-label="Закрыть рекомендацию">×</button></form><p class="eyebrow">РЕКОМЕНДАЦИЯ / ПИЛОТ</p><h2 id="recommendation-title">Начать переход с пилота</h2><p id="recommendation-description">Передайте собственной команде часть вечернего потока с 18:30 до 22:30. Остальные обращения и резерв на дни запуска оставьте подрядчику.</p><p class="dialog__footnote">Сравните команды в одни и те же часы, отдельно по тёплым контактам и горячим заявкам. Расширяйте пилот, если человек отвечает быстрее, а доля полных оплат за 14 дней не снижается.</p></div>
+  </dialog>
+</body>
+</html>
