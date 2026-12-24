@@ -1,0 +1,6 @@
+name = "lenivins-email-bot"
+main = "src/worker.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+SHEET_URL = "https://docs.google.com/spreadsheets/d/1Nf2JKKWBQ-tr-N4Za-3dQLsWzJ_2lfVK5XfeZ5C1H4s/edit#gid=971307368"

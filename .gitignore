@@ -1,1 +1,6 @@
 /tmp/
+.env
+.env.*
+.dev.vars
+.wrangler/
+node_modules/

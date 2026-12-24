@@ -1,0 +1,13 @@
+{
+  "name": "lenivins-email-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Telegram email collector bot writing to Google Sheets via Cloudflare Workers + Apps Script",
+  "scripts": {
+    "test": "node --test test/worker.test.js",
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy",
+    "set-webhook": "node scripts/set-webhook.mjs"
+  }
+}
